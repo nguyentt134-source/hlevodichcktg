@@ -1,0 +1,66 @@
+@charset "utf-8";
+/* CSS Document */
+
+*{box-sizing: border-box}
+
+.banner {
+	width:100%; height:auto;
+}
+.imgs {
+	width:100%; height:auto; border-radius: 20px;
+}
+
+body {
+	font-family:Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif"; font-size: 16px; color:  #11224E; background-color: #EEEEEE
+}
+
+header {
+	width: 100%; height: 70px; background-color: #F59812;
+}
+
+.container{width: 80%; margin: 0 auto}
+
+.logo{float:left; }
+
+.menu a {padding: 10px 20px; text-decoration: none;color:#EEEEEE; text-transform: capitalize }
+
+.menu {float: right; padding: 20px }
+
+.menu a:hover {color: #CBD99B}
+
+main{clear:both;width: 100%; min-height: 500px;padding: 0 100px}
+
+.w25{width: 25%; padding: 15px; float: left}
+
+.vien{width: 100%; min-height: 200px; border-radius: 20px; box-shadow:0 2px 6px #626262; padding: 10px;text-align: center;margin-top: 40px}
+
+.tour{font-size: 20px; color: #11224E; text-transform: capitalize}
+
+.gia{color: #F87B1B}
+
+footer {
+	width: 100%; height: 70px; background-color: #F59812 ; text-align: center; color: #EEEEEE; clear: both; line-height: 50px
+}
+
+.sgp {width: 40%; float: left; min-height: 100px; color: #11224E; text-align: left; padding: 30px}
+
+.fpt {background-color: #CBD99B; color: #11224E; width: 100%; margin-top: 5px; border-radius: 5px;border: none; height: 10 auto; padding: 10px; text-emphasis-color: #11224E}
+
+.spn {padding: 5px; background-color: #F87B1B; color: #EEEEEE; font: bold; border-radius: 5px; border: none; float: left}
+
+.box { padding: 10px; background-color: #F87B1B; color: #EEEEEE; font: bold; border-radius: 5px; border: none; margin-top: 10px;box-shadow: 0 2px 6px #626262; width: 60%; cursor: pointer; height: 50px}
+
+.box:hover {box-shadow: none; background-color: #F87B1B; color: #11224E}
+
+.spn { padding: 10px; background-color: #11224E; color: #EEEEEE; font: bold; border-radius: 5px; border: none; margin-top: 10px;box-shadow: 0 2px 6px #626262; width: 35%; cursor: pointer; float: right; height: 50px}
+
+.spn:hover {box-shadow: none; background-color: #11224E; color: #CBD99B}
+
+.t1 {width: 60%; float: right; min-height: 100px; color: #11224E; text-align: left; padding: 30px}
+
+.geng {width: 100%; color: #11224E; padding: 20px; border-radius: 30px; box-shadow: 0 2px 6px #626262; align-content: center; text-align: left;}
+
+.ig {width: 100%; min-height: 100px; border-radius: 10px}
+
+.hle {font-size: 15px; margin-left: 20px}
+
